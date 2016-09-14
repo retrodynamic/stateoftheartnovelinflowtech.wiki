@@ -6,16 +6,24 @@ State of the Art - Novel InFlow Tech - Featured Project Development; 1-Gearturbi
 
 ![GEARTURBINE PATENT DRAW](https://sites.google.com/site/gearturbineprojectimagens/home/Gearturbine%20Isometric%20Patent%20Draw%20Hand%20Made.jpg)
 
+![GEARTURBINE DRAW](https://sites.google.com/site/gearturbineprojectimagens/home/gearturbine%20draw.jpg)
+
 1-GEARTURBINE PROJECT
 Rotary-Turbo-InFlow Tech
 Atypical InFlow Thermodynamic
 Technology Proposal Submission
 Novel Fueled Motor Engine Type
 
+![Gearturbine Inside view](https://sites.google.com/site/gearturbineprojectimagens/home/Gearturbine%20Inside%20View%20Conduits%20and%20Turbos.jpg)
+
+![ISOMETRIC  Gearturbine](https://sites.google.com/site/gearturbineprojectimagens/home/Gearturbine%20Frame%20Lines%20Isometrico.jpg)
+
 [*1-GEARTURBINE BEHANCE Images Gallery Portafolio](https://www.behance.net/gallery/21019191/Novel-Rotary-Turbo-InFlow-Tech-Gearturbine-Project)
 
 *State of the art Innovative concept Top system Higher efficient percent.*Power by bar, for Air-Planes, Sea-Boats, Land-Transport & Dynamic Power-Plant Generation.
 -Have similar system of the Aeolipile Heron Steam device from Alexandria 10-70 AD. -New Form-Function Motor-Engine Device. Next Step, Epic Design Change, Broken-Seal Revelation. -Desirable Power-Plant Innovation.
+
+![Gearturbine Front View](https://sites.google.com/site/gearturbineprojectimagens/home/Gearturbine%20front%20view.jpg)
 
 YouTube; * Atypical New • GEARTURBINE / Retrodynamic = DextroRPM VS LevoInFlow + Ying Yang Thrust Way Type - Non Waste Looses
 
@@ -30,6 +38,8 @@ YouTube; * Atypical New • GEARTURBINE / Retrodynamic = DextroRPM VS LevoInFlow
 6)2-Turbo 2 hot
 7)2-Turbo 1 hot
 8)1-Turbine / bigger
+
+![Gearturbine Retrodynamic](https://novelrotaryturboinflowtech.files.wordpress.com/2014/10/gearturbine-retrodynamic-effect-rotary-move-vs-inflow-way.jpeg)
 
 -With Retrodynamic Dextrogiro vs Levogiro Phenomenon Effect. / Rotor-RPM VS InFlow / front to front; "Collision-Interaction Type" - inflow vs blades-gear-move. Technical unique dynamic innovative motion mode. [Retrodynamic Reaction = When the inflow have more velocity the rotor have more RPM Acceleration, with high (XY Position) Momentum] Which the internal flow (and rotor) duplicate its speed, when activated being in a rotor (and inflow) with [inverse] opposite Turns. The Reaction at front of the action. A very strong Novel torque power concept.
 
